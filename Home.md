@@ -1,4 +1,4 @@
-# Zone ID Assignment for Activity Nodes (Using Chicago Dataset Example)
+# Zone ID Assignment for Activity Nodes (Using Chicago Dataset Example) https://github.com/asu-trans-ai-lab/grid2demand/blob/main/datasets/Chicago_30K_nodes/poi.csv
 
 - Start with an initial **zone ID** based on **OpenStreamMap** (using the **OSM2gmns** package). For example, in the **Chicago dataset**, we have **30K nodes**, and around **3K activity nodes** are identified from primary and secondary streets or interfacing points. The initial `zone_id` from **osm2gmns** is the same as the node ID. These IDs will be overwritten by **grid2demand** when using grid systems or external **TAZ**.
 - **Zone IDs** should remain consistent. For example, once the **grid2demand** process assigns activity nodes within the **10x10 grid**, nodes will maintain consistent zone assignments unless explicitly modified by external TAZ data, such as the **40K census blocks** in the **Chicago dataset**.
